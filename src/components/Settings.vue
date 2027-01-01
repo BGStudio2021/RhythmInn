@@ -46,11 +46,11 @@ onMounted(() => {
             <img :src="favicon" class="project-icon">
             <div class="project-name-and-version">
                 <div class="project-name">拾音栈 - RhythmInn</div>
-                <div class="project-version">Version 1.2.4</div>
+                <div class="project-version">Version 1.2.5</div>
             </div>
         </div>
         <div style="margin-top: 16px;">本项目基于 MIT 许可证开源。 </div>
-        <div style="margin-top: 8px;">Copyright © 2026 Burger Studio.</div>
+        <div style="margin-top: 8px;">Copyright © 2027 Burger Studio.</div>
         <div style="margin-top: 16px;">
             查看原歌单：
             <Link href="https://music.163.com/playlist?id=8417254609">PURE - 纯音</Link>
